@@ -1,0 +1,41 @@
+PASS read-only matching
+PASS apply exact originals cave then hook
+PASS already applied no rewrite
+PASS locked silent read refuses
+PASS read error refuses
+PASS wrong version refuses
+PASS foreign cave refuses
+PASS foreign hook refuses
+PASS partial group refuses
+PASS process changed refuses
+PASS second write failure stops
+PASS notification layout and all eight outcome messages
+PASS main menu never applies
+PASS first loaded player tick waits
+PASS second tick waits
+PASS third stable tick applies
+PASS player change resets stability
+PASS player disappearance resets
+PASS process exit resets
+PASS persistent build mismatch refuses
+PASS persistent conflict refuses
+PASS persistent unavailable read refuses
+PASS transient loading mismatch recovers
+PASS already applied never writes
+PASS write failure never retries
+PASS no game initial idle
+PASS process appears
+PASS same process preapply active
+PASS same process postapply held
+PASS proc list failure does not rearm
+PASS one missing sample not close
+PASS same process returns without duplicate write
+PASS two missing samples close event
+PASS close event once
+PASS same old identity remains held after absence
+PASS new pid new session
+PASS reused pid with new start time rearms
+PASS microsecond start distinction
+PASS long session never reapplies
+PASS direct process replacement without observed exit rearms
+PASS unreliable list resets close counter
